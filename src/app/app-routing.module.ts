@@ -11,7 +11,23 @@ const routes: Routes = [
   {
     path: 'update-contact/:id',
     loadChildren: () => import('./update-contact/update-contact.module').then( m => m.UpdateContactPageModule)
+  },  {
+    path: 'login',
+    loadChildren: () => import('./login/login.module').then( m => m.LoginPageModule)
+  },
+  {
+    path: 'registro',
+    loadChildren: () => import('./registro/registro.module').then( m => m.RegistroPageModule)
+  },
+  {
+    path: 'rutas',
+    loadChildren: () => import('./rutas/rutas.module').then( m => m.RutasPageModule)
+  },
+  {
+    path: 'horarios',
+    loadChildren: () => import('./horarios/horarios.module').then( m => m.HorariosPageModule)
   }
+
 ];
 
 @NgModule({
